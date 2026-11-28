@@ -1,0 +1,44 @@
+Copyright (c) 2026 <your name>
+
+Two different things live in this repository, under two different terms.
+
+--------------------------------------------------------------------------
+1. The scripts in `scripts/`
+--------------------------------------------------------------------------
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+2. The font data in `patched/`
+--------------------------------------------------------------------------
+
+The 144 TrueType files inside `patched/resource-pack-notepad.zip` are derived
+from the resource pack published with:
+
+    https://github.com/bikini/minecraft2shell
+
+That upstream repository publishes no license file, which means copyright in
+its artifacts remains with its author. This repository's copy differs from the
+original only in four numeric constants per face, as documented in README.md.
+
+Redistribution here is for study and reproducibility. Anyone redistributing
+these fonts further should keep the attribution above and contact the original
+author regarding terms.
